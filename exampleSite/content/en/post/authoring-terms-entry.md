@@ -1,5 +1,5 @@
 ---
-author : ['Author Name', 'A.N. Other']
+author : ['Author Name']
 title: "Authoring Terms Entry"
 description: "How to set the cover and linking of terms entry in hugo-foxx theme"
 date: 2025-02-03

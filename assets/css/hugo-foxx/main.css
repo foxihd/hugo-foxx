@@ -475,6 +475,7 @@ blockquote {
     width: var(--golden-ratio);
 }
 
+header nav.author li,
 hgroup h1,
 figure,
 blockquote > p,
