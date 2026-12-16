@@ -112,14 +112,14 @@
     {{- end }}
     {{- if not $pages }}
         <section style="margin: 1in 0;text-align:center">
+            <h1 class="textssc" style="line-height:1;font-size:1.618pc;margin-bottom:0">{{ i18n "noArticle" }}</h1>
+            <br>
             <img src="https://i.pinimg.com/736x/bf/34/76/bf3476c1569c5af162779ecbb4134c3a.jpg"
                 alt="a cat that's unsure on what to do with his laptop and don't have five year goals"
                 title="a cat that's unsure on what to do with his laptop and don't have five year goals"
                 width="320px" height="320px">
             <br>
-            <strong class="textssc" style="line-height:1;font-size:1.618pc">{{ i18n "noArticle" }}</strong>
-            <br>
-            <div style="max-width:320px">{{ i18n "noArticlePost" }}</div>
+            <div style="max-width:320px;margin:auto">{{ i18n "noArticlePost" }}</div>
         </section>
     {{- end }}
     {{- if .Sections }}
