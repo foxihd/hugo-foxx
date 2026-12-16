@@ -128,3 +128,13 @@
     other = "Print"
 [share]
     other = "Share"
+[fontsize]
+    other = "Font size"
+[small]
+    other = "Small"
+[medium]
+    other = "Medium"
+[large]
+    other = "Large"
+[extraLarge]
+    other = "Extra-Large"

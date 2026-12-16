@@ -93,6 +93,7 @@ nav details[open] > ul,
             transform-origin: var(--tso);
 }
 
+#fs > input,
 #menu,
 #bionReadSwitch,
 body > input,

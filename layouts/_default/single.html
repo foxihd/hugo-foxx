@@ -51,11 +51,22 @@
     {{- end }}
 
     <menu id="doc-panel"
-        style="display:none;"
         data-i18n-bionRead="{{ i18n "bionRead" }}"
         data-i18n-print="{{ i18n "print" }}"
         data-i18n-share="{{ i18n "share" }}"
-    ></menu>
+        >
+        <menu id="fs" aria-label="{{ i18n "fontsize" }}">
+            {{/*  <label for="fs-xs" id="l-xs" aria-label="{{ i18n "extraSmall"}}">xs</label>  */}}
+            <input type="radio" id="fs-s" name="fs" value="9">
+            <label for="fs-s" id="l-s" aria-label="{{ i18n "small"}}">s</label>
+            <input type="radio" id="fs-m" name="fs" value="10" checked>
+            <label for="fs-m" id="l-m" aria-label="{{ i18n "medium"}}">m</label>
+            <input type="radio" id="fs-l" name="fs" value="11">
+            <label for="fs-l" id="l-l" aria-label="{{ i18n "large"}}">l</label>
+            <input type="radio" id="fs-xl" name="fs" value="12">
+            <label for="fs-xl" id="l-xl"  aria-label="{{ i18n "extraLarge"}}">xl</label>
+        </menu>
+    </menu>
 
     {{- partial "page/audio.html" . }}
 

@@ -118,3 +118,13 @@
     other = "Cetak"
 [share]
     other = "Bagikan"
+[fontsize]
+    other = "Ukuran huruf"
+[small]
+    other = "Kecil"
+[medium]
+    other = "Medium"
+[large]
+    other = "Besar"
+[extraLarge]
+    other = "Extra-Besar"

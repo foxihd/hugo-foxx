@@ -4,7 +4,7 @@
 <html lang="{{ $lang }}" dir="{{ $dir }}">
 <head>
     {{ partial "head.html" . }}
-    {{- if eq (lower site.Params.analytics.append) "head" -}}
+    {{- if and (eq (lower site.Params.analytics.append) "head") (ne hugo.Environment "development") -}}
         {{ partialCached "analytics.html" . }}
     {{- end }}
     {{ block "head" . }}{{ end }}
@@ -23,7 +23,7 @@
             {{ partial "footer.html" . }}
         </footer>
     </main>
-    {{- if eq (lower site.Params.analytics.append) "body" -}}
+    {{- if and (eq (lower site.Params.analytics.append) "body") (ne hugo.Environment "development") -}}
         {{ partialCached "analytics.html" . }}
     {{- end }}
 </body>

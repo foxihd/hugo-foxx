@@ -63,6 +63,16 @@ body {
 }
 
 main {
+    --tiny: calc(var(--fs) * 0.618rem);
+    --scriptsize: calc(var(--fs) * 0.786rem);
+    --footnotesize: calc(var(--fs) * 1rem);
+    --small: calc(var(--fs) * 1.111rem);
+    --normalsize: calc(var(--fs) * 1.272rem);
+    --large: calc(var(--fs) * 1.414rem);
+    --Large: calc(var(--fs) * 1.618rem);
+    --LARGE: calc(var(--fs) * 2.058rem);
+    --huge: calc(var(--fs) * 2.618rem);
+    --Huge: calc(var(--fs) * 3.33rem);
     display: grid;
     grid-template-columns: calc(29.3% - 5rem)  calc(70.7% - 2rem) 3rem;
     margin: auto;
@@ -74,6 +84,7 @@ main {
     font-size: var(--normalsize);
     font-variant-numeric: oldstyle-nums;
     scrollbar-gutter: stable;
+    transition: 1s;
 }
 
 main:before {
@@ -182,6 +193,7 @@ img {
 
 /*  */
 
+menu,
 nav ul,
 ul[role=presentation],
 ul.presentation {
@@ -202,6 +214,7 @@ nav ul li {
     line-height: 1.2;
 }
 
+#fs::before,
 nav strong,
 .main > header,
 header.article,
@@ -458,6 +471,7 @@ p * {
     margin-top: 0;
     padding-top: 0;
     text-indent: 0 !important;
+    transition: 1s;
 }
 
 hgroup,
@@ -620,4 +634,78 @@ h2.textssc > a::after,
 #to-top {
     -webkit-transform: var(--tsf);
             transform: var(--tsf);
+}
+
+#doc-panel {
+    display: flex;
+    margin-top: 3.14rem;
+    border-top: 0.5pt solid #80808022;
+    border-bottom: 0.5pt solid #80808022;
+    width: var(--golden-ratio);
+    gap: 1ex;
+}
+
+.article + #doc-panel {
+    width: unset;
+}
+
+/* #fs-xs:checked ~ main {
+    --fs: 0.8;
+} */
+
+main:has(#fs-s:checked) {
+    --fs: 0.9;
+}
+
+main:has(#fs-m:checked) {
+    --fs: 1;
+}
+
+main:has(#fs-l:checked) {
+    --fs: 1.1;
+}
+
+main:has(#fs-xl:checked) {
+    --fs: 1.2;
+}
+
+#fs {
+    margin-top: auto;
+    display: flex;
+    padding: 1ex;
+    align-items: center;
+    width: 100%;
+}
+
+#fs::before {
+    content: attr(aria-label) ':';
+    margin-right: auto;
+}
+
+#fs label {
+    --s: 2.5rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 2rem;
+    padding: 0 1ex;
+    width: var(--s);
+    height: var(--s);
+    text-transform: lowercase;
+    color: var(--mid);
+    font-variant-caps: all-small-caps;
+}
+
+/* #fs-xs:checked ~ main #l-xs, */
+#fs input:checked + label,
+#fs input:focus + label {
+    overflow: hidden;
+    color: var(--fc);
+    font-weight: 700;
+    text-decoration: underline;
+}
+
+#fs input:focus + label {
+    color: var(--bg);
+    background: var(--fg);
 }

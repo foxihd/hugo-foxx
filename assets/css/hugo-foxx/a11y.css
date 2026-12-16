@@ -5,20 +5,6 @@
 
 /*  label */
 
-#doc-panel {
-    display: flex;
-    margin-top: 3.14rem;
-    border-top: 1pt solid #80808022;
-    border-bottom: 1pt solid #80808022;
-    padding: 0;
-    width: var(--golden-ratio);
-    gap: 1ex;
-}
-
-.article + #doc-panel {
-    width: unset;
-}
-
 .has-aria-label {
     padding: 3pt 1ex 1pt;
     color: var(--fg);
@@ -37,7 +23,7 @@
     align-items: center;
     -webkit-transform-origin: left;
             transform-origin: left;
-    padding: 0 1ex;
+    padding: 0 1ex 0 2pt;
 }
 
 #shareButton::before {
@@ -73,4 +59,21 @@ input:checked + #bionReadButton {
     -webkit-transform: scale(0.8);
             transform: scale(0.8);
     background: #80808022;
+}
+
+#bionReadButton > span {
+    display: flex;
+    flex-direction: column;
+    line-height: 0.6;
+    letter-spacing: 0;
+}
+
+#fs::before {
+    display: none;
+}
+
+#fs {
+    margin: auto;
+    padding: 0;
+    width: unset;
 }

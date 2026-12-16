@@ -35,13 +35,13 @@
     transition: 1s ease-in;
 }
 
-#lightSwitch:checked + main #lightSwitchIndicator::before {
+#lightSwitch:checked ~ main #lightSwitchIndicator::before {
     --tsf: scale(1);
     box-shadow: var(--moon);
 }
 
 #menu:focus + label,
-#lightSwitch:focus + main #lightSwitchIndicator {
+#lightSwitch:focus ~ main #lightSwitchIndicator {
     --b: var(--fg);
 }
 
@@ -59,7 +59,7 @@ main {
     color: var(--fg);
 }
 
-input:checked + main {
+#lightSwitch:checked ~ main {
         --off: #fff;
         --ac: {{ or $dark.ac "#d5ad2a" }};
         --bg: {{ or $dark.bg "#111" }};
@@ -86,7 +86,7 @@ input:checked + main {
         --s5e: #ab98d7; --y7i: #00b1dd; --i3i: #f57f8b; --t9u: #01bc4c;
     }
 
-    input:checked + main {
+    #lightSwitch:checked ~ main {
         --off: #000;
         --ac: {{ or $light.ac "#800000" }};
         --bg: {{ or $light.bg "#f9f9f9" }};
@@ -114,7 +114,7 @@ input:checked + main {
         transition: 1s ease-in;
     }
 
-    #lightSwitch:checked + main #lightSwitchIndicator::before {
+    #lightSwitch:checked ~ main #lightSwitchIndicator::before {
         --tsf: scale(0.75);
         box-shadow: var(--sun);
     }
@@ -129,7 +129,7 @@ input:checked + main {
     }
 
     main.switch,
-    input:checked + main {
+    #lightSwitch:checked ~ main {
         --ac: {{ or $dark.more.ac $dark.ac "#d5ad2a" }};
         --bg: {{ or $dark.more.bg "#000" }};
         --fg: {{ or $dark.more.fg "#fff" }};
