@@ -653,27 +653,28 @@ h2.textssc > a::after,
     --fs: 0.8;
 } */
 
-main:has(#fs-s:checked) {
+main:has(#fs9:checked) {
     --fs: 0.9;
 }
 
-main:has(#fs-m:checked) {
+main:has(#fs10:checked) {
     --fs: 1;
 }
 
-main:has(#fs-l:checked) {
+main:has(#fs11:checked) {
     --fs: 1.1;
 }
 
-main:has(#fs-xl:checked) {
+main:has(#fs12:checked) {
     --fs: 1.2;
 }
 
 #fs {
-    margin-top: auto;
     display: flex;
-    padding: 1ex;
     align-items: center;
+    margin-top: auto;
+    border: none;
+    padding: 1ex;
     width: 100%;
 }
 
