@@ -35,6 +35,10 @@ if(localStorage) {
         const sfs = document.querySelector(`input[name="fs"][value="${cfs}"]`);
         if (sfs) {
             sfs.checked = true
+        } else {
+            document.querySelector('main').insertAdjacentHTML(
+                'beforeend',
+                `<input type="radio" id="fs${cfs}" checked>`);
         }
     }
     fs.forEach(s => {
