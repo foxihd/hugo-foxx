@@ -322,6 +322,7 @@ ul.delimiter li:last-child:after {
     margin-bottom: auto;
 }
 
+#fs > legend,
 details.presentation > summary::-webkit-details-marker,
 details.presentation > summary::marker,
 nav details > summary::-webkit-details-marker,
