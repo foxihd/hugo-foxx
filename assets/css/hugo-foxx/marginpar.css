@@ -93,11 +93,13 @@ nav details[open] > ul,
             transform-origin: var(--tso);
 }
 
-#fs > input,
+
+/* #fs > input,
 #menu,
 #bionReadSwitch,
 body > input,
-.marginpar-ctrl {
+.marginpar-ctrl, */
+input {
     position: absolute;
     clip-path: circle(0);
 }
