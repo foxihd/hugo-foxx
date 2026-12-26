@@ -418,12 +418,12 @@ if (bskyRoot) {
 
     const renderSkeets = (thread) => {
         const node = document.createDocumentFragment();
-        const list = (htmlString) => {
-            const  li = document.createElement('li');
-                   li.innerHTML = htmlString.trim();
-            return li.firstChild;
-        }
         for (const comment of thread.replies) {
+            const list = (htmlString) => {
+                const  li = document.createElement('li');
+                    li.innerHTML = htmlString.trim();
+                return li.firstChild;
+            }
             const skeet = list(renderSkeet(comment));
             if (comment.replies) {
                 const ul = document.createElement('ul');
